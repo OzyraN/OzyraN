@@ -7,9 +7,9 @@
 <br/><br/>
 
 ![Pronouns](https://img.shields.io/badge/pronouns-she%2Fher-f4f7fb?style=flat-square&labelColor=e6eef7&color=4a89c7)
-![Location](https://img.shields.io/badge/Argentina-f4f7fb?style=flat-square&labelColor=e6eef7&color=6ca6dc)
-![Org](https://img.shields.io/badge/Yuimaru%20Co.-f4f7fb?style=flat-square&labelColor=e6eef7&color=4a89c7)
-![Role](https://img.shields.io/badge/Illustrator%20%26%20Dev-f4f7fb?style=flat-square&labelColor=e6eef7&color=6ca6dc)
+![Location](https://img.shields.io/badge/📍-Argentina-f4f7fb?style=flat-square&labelColor=e6eef7&color=6ca6dc)
+![Org](https://img.shields.io/badge/🏮-Yuimaru%20Co.-f4f7fb?style=flat-square&labelColor=e6eef7&color=4a89c7)
+![Role](https://img.shields.io/badge/🎨-Illustrator%20%26%20Dev-f4f7fb?style=flat-square&labelColor=e6eef7&color=6ca6dc)
 
 </div>
 
@@ -23,9 +23,9 @@
 
 <div align="center">
 
-I make small things in my free time — usually **websites**, **apps** and **game dev**, depending on how much energy I have left.
+I make small, cozy things in my free time — usually **websites**, **apps**, and **game dev**, depending on how much energy I have left (´｡• ᵕ •｡`) ♡
 
-Most of my days go into illustration, so code happens in bursts rather than every single day. I like tinkering, learning by breaking things, and shipping tiny ideas I wanted to see exist ⋆.˚
+Most of my days go into illustration, so code happens in little bursts rather than every single day. I like tinkering, learning by breaking things, and shipping tiny ideas I just wanted to see exist ⋆.˚ ✧ ₊˚
 
 </div>
 
