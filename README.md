@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://i.ibb.co/xK9PQFLk/Gemini-Generated-Image-3781fc49a37b5bc9.jpg" width="100%"/>
+<img src="https://i.ibb.co/YBgY48hb/OZYBANNER.png" width="100%"/>
 
 </div>
 
