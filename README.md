@@ -1,27 +1,31 @@
 <div align="center">
 
-<img src="https://i.ibb.co/7dzT87zm/Gemini-Generated-Image-0595ac7b374e2162-1.jpg" width="100%"/>
+<a href="https://github.com/OzyraN">
+  <img src="https://i.ibb.co/Kzs8xhsH/Banner-Ozy.png" alt="OzyraN Banner" width="100%"/>
+</a>
+
+<br/><br/>
+
+![Pronouns](https://img.shields.io/badge/pronouns-she%2Fher-f4f7fb?style=flat-square&labelColor=e6eef7&color=4a89c7)
+![Location](https://img.shields.io/badge/Argentina-f4f7fb?style=flat-square&labelColor=e6eef7&color=6ca6dc)
+![Org](https://img.shields.io/badge/Yuimaru%20Co.-f4f7fb?style=flat-square&labelColor=e6eef7&color=4a89c7)
+![Role](https://img.shields.io/badge/Illustrator%20%26%20Dev-f4f7fb?style=flat-square&labelColor=e6eef7&color=6ca6dc)
 
 </div>
+
+<br/>
 
 ---
 
 ## About Me
 
-<div align="center">
-
-I do silly things in my free time — usually **websites**, and **game dev**, depending on how lazy I'm feeling.
-
-I'm also an illustrator almost full-time, so coding happens in bursts rather than every day. I experiment, learn, and build at my own pace, and most of it are small ideas I just wanted to see exist ⋆.˚
-
-</div>
+<br/>
 
 <div align="center">
 
-![Pronouns](https://img.shields.io/badge/pronouns-she%2Fher-1a1a1a?style=flat-square&labelColor=1a1a1a)
-![Location](https://img.shields.io/badge/📍-Argentina-1a1a1a?style=flat-square&labelColor=1a1a1a)
-![Company](https://img.shields.io/badge/🏮-Yuimaru%20Co.-1a1a1a?style=flat-square&labelColor=1a1a1a)
-![Role](https://img.shields.io/badge/🎨-Illustrator%20%26%20Dev-1a1a1a?style=flat-square&labelColor=1a1a1a)
+I make small things in my free time — usually **websites**, **apps** and **game dev**, depending on how much energy I have left.
+
+Most of my days go into illustration, so code happens in bursts rather than every single day. I like tinkering, learning by breaking things, and shipping tiny ideas I wanted to see exist ⋆.˚
 
 </div>
 
@@ -31,32 +35,31 @@ I'm also an illustrator almost full-time, so coding happens in bursts rather tha
 
 ## Tech Stack
 
+<br/>
+
 <div align="center">
 
-**Languages**
-<br/>
-![JavaScript](https://img.shields.io/badge/JavaScript-1a1a1a?style=for-the-badge&logo=javascript&logoColor=F2A6B2)
-![TypeScript](https://img.shields.io/badge/TypeScript-1a1a1a?style=for-the-badge&logo=typescript&logoColor=F2A6B2)
-![C%23](https://img.shields.io/badge/C%23-1a1a1a?style=for-the-badge&logo=csharp&logoColor=F2A6B2)
+`languages`
+<br/><br/>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=js,ts,cs&theme=light&perline=6" alt="Languages"/>
+</a>
 
-**Frameworks & Libraries**
 <br/>
-![React](https://img.shields.io/badge/React-1a1a1a?style=for-the-badge&logo=react&logoColor=8FA8D6)
-![Astro](https://img.shields.io/badge/Astro-1a1a1a?style=for-the-badge&logo=astro&logoColor=8FA8D6)
-![Vite](https://img.shields.io/badge/Vite-1a1a1a?style=for-the-badge&logo=vite&logoColor=8FA8D6)
-<br/>
-![Tailwind](https://img.shields.io/badge/Tailwind-1a1a1a?style=for-the-badge&logo=tailwindcss&logoColor=8FA8D6)
-![Node.js](https://img.shields.io/badge/Node.js-1a1a1a?style=for-the-badge&logo=node.js&logoColor=8FA8D6)
-![Express](https://img.shields.io/badge/Express-1a1a1a?style=for-the-badge&logo=express&logoColor=8FA8D6)
 
-**Game Dev & Desktop**
-<br/>
-![Unity](https://img.shields.io/badge/Unity-1a1a1a?style=for-the-badge&logo=unity&logoColor=E8E8E8)
-![Electron](https://img.shields.io/badge/Electron-1a1a1a?style=for-the-badge&logo=electron&logoColor=E8E8E8)
+`web & frontend`
+<br/><br/>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=react,astro,vite,tailwind&theme=light&perline=6" alt="Web and Frontend"/>
+</a>
 
-**Tools**
 <br/>
-![Git](https://img.shields.io/badge/Git-1a1a1a?style=for-the-badge&logo=git&logoColor=E8E8E8)
+
+`backend, game dev & tools`
+<br/><br/>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,unity,git&theme=light&perline=6" alt="Backend, Game Dev and Tools"/>
+</a>
 
 </div>
 
@@ -66,25 +69,22 @@ I'm also an illustrator almost full-time, so coding happens in bursts rather tha
 
 ## Stats
 
-<div align="center">
-
-<img src="https://github-stats-extended.vercel.app/api?username=OzyraN&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D0D0D&amp;title_color=F2A6B2&amp;icon_color=8FA8D6&amp;text_color=E8E8E8" height="165"/>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=OzyraN&amp;layout=compact&amp;hide_border=true&amp;bg_color=0D0D0D&amp;title_color=F2A6B2&amp;text_color=E8E8E8" height="165"/>
-
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=OzyraN&amp;theme=dark&amp;hide_border=true&amp;background=0D0D0D&amp;stroke=0D0D0D&amp;ring=F2A6B2&amp;fire=F2A6B2&amp;currStreakNum=E8E8E8&amp;currStreakLabel=F2A6B2&amp;sideNums=E8E8E8&amp;sideLabels=8FA8D6&amp;dates=6b6b6b"/>
+<div align="center">
+
+[![GitHubCard](https://githubcard.com/OzyraN.svg?template=social)](https://githubcard.com/OzyraN/card?utm_source=github&utm_medium=readme&template=social)
 
 </div>
 
----
-
 <br/>
+
+---
 
 <div align="center">
 
-<sub>thanks for stopping by, have a cute day (っ˘ω˘ς) ♡</sub>
+<sub>Thanks for stopping by (っ˘ω˘ς) ♡</sub>
 <br/><br/>
-<img src="https://komarev.com/ghpvc/?username=OzyraN&amp;color=1a1a1a&amp;style=flat" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=OzyraN&color=4a89c7&style=flat-square" alt="Profile views"/>
 
 </div>
