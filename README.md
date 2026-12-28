@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/1200x/c7/c2/81/c7c2811ac73d6b84fb4041c8338b4307.jpg" width="100%"/>
+<img src="https://i.ibb.co/xK9PQFLk/Gemini-Generated-Image-3781fc49a37b5bc9.jpg" width="100%"/>
 
 </div>
 
